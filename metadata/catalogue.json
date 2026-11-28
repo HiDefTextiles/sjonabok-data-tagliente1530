@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "dataset": "sjonabok-data-tagliente1530",
+  "source_url": "https://www.metmuseum.org/art/collection/search/357722",
+  "assembled_on": "2026-11-28",
+  "object": {
+    "title": "Essempio di recammi",
+    "accessionNumber": "35.75.3(1-55)",
+    "objectDate": "1530",
+    "medium": "Woodcut",
+    "dimensions": "Overall: 7 13/16 x 6 3/16 x 3/8 in. (19.8 x 15.7 x 1 cm)",
+    "creditLine": "Harris Brisbane Dick Fund, 1935",
+    "repository": "Metropolitan Museum of Art, New York, NY",
+    "constituents": [
+      {
+        "constituentID": 162508,
+        "role": "Author",
+        "name": "Giovanni Antonio Tagliente",
+        "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500524233",
+        "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q24971336",
+        "gender": ""
+      },
+      {
+        "constituentID": 87931,
+        "role": "Publisher",
+        "name": "Giovanni Antonio di Nicolini da Sabio e i fratelli",
+        "constituentULAN_URL": "",
+        "constituentWikidata_URL": "",
+        "gender": ""
+      }
+    ],
+    "isPublicDomain": true
+  },
+  "overview": {
+    "catalogue_note": "about 55 page images"
+  },
+  "provenance": [
+    {
+      "entry_as_listed": "A. E. Witty",
+      "source_url": "https://www.metmuseum.org/art/collection/search/357722"
+    }
+  ],
+  "exhibition_history": [
+    {
+      "entry_as_listed": "New York. The Metropolitan Museum of Art. \"Early Pattern Books, Lace, Embroidery, and Woven Textiles,\" March 15–May 30, 1938.",
+      "source_url": "https://www.metmuseum.org/art/collection/search/357722"
+    },
+    {
+      "entry_as_listed": "Paris. Institut du Monde Arabe. \"Venise et l'Orient,\" October 2, 2006–February 18, 2007.",
+      "source_url": "https://www.metmuseum.org/art/collection/search/357722"
+    },
+    {
+      "entry_as_listed": "New York. The Metropolitan Museum of Art. \"Fashion and Virtue: Textile Patterns and the Print Revolution, 1520–1620,\" October 20, 2015–January 10, 2016.",
+      "source_url": "https://www.metmuseum.org/art/collection/search/357722"
+    }
+  ],
+  "catalogue_raisonne": [
+    {
+      "entry_as_listed": "Lotz 64b (title page), Lotz 64c (content)",
+      "source_url": "https://www.metmuseum.org/art/collection/search/357722"
+    }
+  ],
+  "references": [],
+  "linked_records": [
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/357722",
+      "role": "Museum object record",
+      "object_id": 357722
+    },
+    {
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/357722",
+      "role": "Museum object API"
+    }
+  ],
+  "access_notes": [],
+  "dataset_catalogue": {
+    "code": "tagliente1530",
+    "title": "Essempio di recammi",
+    "author": "Giovanni Antonio Tagliente (ca. 1465–1528)",
+    "publisher": "Giovanni Antonio di Nicolini da Sabio and brothers",
+    "place": "Venice",
+    "country": "Italy",
+    "year": "1530",
+    "year_note": "",
+    "kind": "printed pattern book (woodcut)",
+    "holder": "The Metropolitan Museum of Art",
+    "holder_place": "New York",
+    "accession": "35.75.3(1-55)",
+    "record_url": "https://www.metmuseum.org/art/collection/search/357722",
+    "rights": "Public Domain",
+    "rights_source": "The Met Open Access: Public Domain (CC0)",
+    "images": "",
+    "chart_plates": "",
+    "notes": "about 55 page images",
+    "lat": "45.4408",
+    "lon": "12.3155",
+    "status": "partly digitised (12 charts)",
+    "first_edition": "1527",
+    "copied_from": "",
+    "copied_note": ""
+  },
+  "section_status": {
+    "provenance": "recorded",
+    "exhibition_history": "recorded",
+    "catalogue_raisonne": "recorded",
+    "references": "not_available_in_consulted_records"
+  }
+}
